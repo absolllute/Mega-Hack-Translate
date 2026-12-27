@@ -43,6 +43,15 @@ Any tags ending in `/PRE` or `/SUF` are respectively prefixes or suffixes to inp
 }
 ```
 
+Tags ending in `/READABLE` are names that describe elements outside of the UI's context. They are used so elements are identifiable on menus that just list element definitions, like the favourites menu. For example:
+
+```
+{
+    "SPEEDHACK/HACK_SPEEDHACK": "Enabled",
+    "SPEEDHACK/HACK_SPEEDHACK/READABLE": "Speedhack"
+}
+```
+
 Tags ending in `/TIP` are tooltips for UI elements.
 
 Please do NOT change any of the tags, they are used to identify the translations.
