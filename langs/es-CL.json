@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Borrar",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Desabilitar en editor",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Desabilita los atajos de Mega Hack al usar el editor de niveles",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "Vacio papito",
   "BYPASS": "Bypass",
   "BYPASS/HACK_ANTI_KICK": "Anti-Kick",

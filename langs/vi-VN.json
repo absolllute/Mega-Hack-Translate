@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Xóa Phím tắt",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Vô hiệu hóa trong Editor",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Vô hiệu hóa phím tắt Mega Hack trong khi dùng editor",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "N/A",
   "BYPASS": "Bypass",
   "BYPASS/HACK_ANTI_KICK": "Anti-Kick",

@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "إزالة ربط المفاتيح",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "تعطيل في المحرر",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "يعطل ربط مفاتيح Mega Hack أثناء استخدام محرر المستويات",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "غير متوفر",
   "BYPASS": "تجاوز",
   "BYPASS/HACK_ANTI_KICK": "مضاد الطرد",

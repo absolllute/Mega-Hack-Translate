@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Kitörlés",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Kikapcsolás az Editorban",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Az editorbabn nem fognak működni a gyorsbillentyűk",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "Üres",
   "BYPASS": "Kitérő",
   "BYPASS/HACK_ANTI_KICK": "Anti-Kirugás",

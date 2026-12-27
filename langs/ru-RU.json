@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Удалить горячие клавиши",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Отключить в редакторе",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Отключает горячие клавиши Mega Hack внутри редактора уровней",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "Не выбрано",
   "BYPASS": "Обход",
   "BYPASS/HACK_ANTI_KICK": "Анти-кик",

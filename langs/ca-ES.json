@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Eliminar Tecles d'Accés",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Desactivar a l'Editor",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Desactiva les tecles d'accés de Mega Hack mentre s'utilitza l'editor de nivells",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "N/D",
   "BYPASS": "Bypass",
   "BYPASS/HACK_ANTI_KICK": "Anti-Expulsió",

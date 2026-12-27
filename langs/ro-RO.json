@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Elimină Scurtăturile",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Dezactivează în Editor",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Dezactivează scurtăturile Mega Hack în timp ce folosești editorul de nivele",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "N/A",
   "BYPASS": "Bypass (Ocolire)",
   "BYPASS/HACK_ANTI_KICK": "Anti-Kick",

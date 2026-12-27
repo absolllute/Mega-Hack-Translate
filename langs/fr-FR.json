@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Supprimer les raccourcis",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Désactiver dans l'Éditeur",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Désactive les raccourcis claviers de Mega Hack dans l'éditeur de niveau",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "N/A",
   "BYPASS": "Bypass",
   "BYPASS/HACK_ANTI_KICK": "Anti-Kick",

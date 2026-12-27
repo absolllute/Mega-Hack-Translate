@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Видалити гарячі клавіші",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Деакт. в редакторі",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Деактивує всі гарячі клавіші Mega Hack під час використання редактора",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "н/в",
   "BYPASS": "Байпаси",
   "BYPASS/HACK_ANTI_KICK": "Анти-кік",

@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Lasterbideak Ezabatu",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Editorean Desgaitu",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Mega Hack-eko lasterbideak desgaitzen ditu maila editorea erabiltzean",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "Hutsik",
   "BYPASS": "Bypass",
   "BYPASS/HACK_ANTI_KICK": "Kanporatzerik Ez",

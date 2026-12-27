@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "キー設定を削除",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "エディターで無効化",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "レベルエディター使用中にMega Hackのキー設定を無効にします",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "該当なし",
   "BYPASS": "バイパス",
   "BYPASS/HACK_ANTI_KICK": "アンチキック",

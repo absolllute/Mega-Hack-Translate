@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Usuń skróty klawiszowe",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Wyłącz w edytorze",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Wyłącza skróty klawiszowe Mega Hack podczas używania edytora poziomów",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "Brak",
   "BYPASS": "Obejścia",
   "BYPASS/HACK_ANTI_KICK": "Anti-kick",

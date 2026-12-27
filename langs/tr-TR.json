@@ -116,6 +116,7 @@
   "KEYBINDS/REMOVE": "Atamalarını Kaldır",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR": "Editörde Kapat",
   "KEYBINDS/HACK_DISABLE_IN_EDITOR/TIP": "Mega Hack üzerinden yapılan tuş atamalarını editörde devre dışı bırakır",
+  "KEYBINDS/HACK_DISABLE_IN_EDITOR/READABLE": "",
   "KEYBINDS/EMPTY": "N/A",
   "BYPASS": "Baypas",
   "BYPASS/HACK_ANTI_KICK": "",
